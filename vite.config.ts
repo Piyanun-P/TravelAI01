@@ -21,8 +21,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'เที่ยวตามฟีล — AI Travel Planner Thailand',
-          short_name: 'เที่ยวตามฟีล',
+          name: 'VibeTrip — เที่ยวตามฟีล | AI Travel Planner Thailand',
+          short_name: 'VibeTrip',
           description:
             'วางแผนท่องเที่ยวไทยตามฟีลที่คุณชอบ ค้นหาด้วยภาพถ่าย Gemini Vision ถามข้อมูลอ้างอิงแหล่งที่มา และคำนวณงบประมาณแบบจำนวนเต็มสตางค์',
           theme_color: '#F3C6C6',

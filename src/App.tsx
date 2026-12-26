@@ -400,7 +400,7 @@ export default function App() {
             className="inline-flex items-center gap-2 font-display text-base font-bold tracking-tight text-[#2F2F2F] whitespace-nowrap shrink-0"
           >
             <img src="/icon.svg" alt="" className="w-6 h-6 rounded-lg shadow-2xs" />
-            <span>เที่ยวตามฟีล</span>
+            <span>VibeTrip</span>
           </button>
 
           <span className="px-2.5 py-0.5 rounded-full bg-[#F9E3E3] text-[11px] font-semibold text-[#2F2F2F] truncate">
@@ -422,7 +422,10 @@ export default function App() {
               alt=""
               className="w-8 h-8 rounded-xl shadow-xs ring-1 ring-[#F0CECE] transition-transform duration-200 group-hover:-rotate-6 group-hover:scale-105"
             />
-            <span>เที่ยวตามฟีล</span>
+            <span className="flex items-baseline gap-1.5">
+              <span>VibeTrip</span>
+              <span className="text-xs font-medium text-[#737373]">เที่ยวตามฟีล</span>
+            </span>
           </button>
 
           <nav className="flex items-center gap-1.5" aria-label="เมนูหลัก">
@@ -522,7 +525,7 @@ export default function App() {
       <footer className="bg-[#2F2F2F] text-[#EAE4E2] rounded-t-[32px] mt-8 md:mt-14 pb-20 md:pb-0">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
           <div className="font-medium text-white/90">
-            เที่ยวตามฟีล · วางแผนเที่ยวไทยง่ายๆ ตามบรรยากาศที่ชอบ
+            VibeTrip · เที่ยวตามฟีล — วางแผนเที่ยวไทยง่ายๆ ตามบรรยากาศที่ชอบ
           </div>
           <div className="text-white/60">
             ราคาและเวลาเปิด-ปิดเป็นค่าประมาณการ โปรดตรวจสอบอีกครั้งก่อนเดินทาง

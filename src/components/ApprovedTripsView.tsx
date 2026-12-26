@@ -91,7 +91,7 @@ export function ApprovedTripsView({
             >
               {/* Cute Tropical Boarding-Pass Strip */}
               <div className="px-5 py-2.5 bg-gradient-to-r from-[#323232] to-[#323232] text-white flex items-center justify-between text-[11px] font-bold tracking-wide">
-                <span>✈️ BOARDING PASS · เที่ยวตามฟีล</span>
+                <span>✈️ BOARDING PASS · VibeTrip · เที่ยวตามฟีล</span>
                 <span className="px-2 py-0.5 rounded-full bg-[#F8DC88] text-[#4A3F20] font-mono">
                   {trip.approvalId}
                 </span>
