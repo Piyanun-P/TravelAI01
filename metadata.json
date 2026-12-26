@@ -1,0 +1,6 @@
+{
+  "name": "เที่ยวตามฟีล — AI Travel Planner Thailand",
+  "description": "วางแผนท่องเที่ยวไทยตามฟีลที่คุณชอบ ค้นหาด้วยภาพถ่าย Gemini Vision ถามข้อมูลอ้างอิงแหล่งที่มา และคำนวณงบประมาณแบบจำนวนเต็มสตางค์ พร้อมโหมด PWA",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
